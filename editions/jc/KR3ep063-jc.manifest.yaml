@@ -1,0 +1,543 @@
+canonical_identifier: bkk:krp/KR3ep063/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ep063/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 葉天士曹仁伯何元長醫案
+  identifiers:
+    krp: KR3ep063
+  tags:
+    kr-categories: KR3ep
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep063.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep063_000-jc.yaml, hash: 'sha256:aaad05537a0da66785c72b632d81e978b8f757920940719a293d701c6cb1dd6a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep063_000-jc.markers.yaml, hash: 'sha256:ece12c51c8c5c527cd2a0e5365d72fdd218b4c3dc36afdb2d9a7050d44cd9b54'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 21041
+  label: 葉天士醫案
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d2
+    span:
+    - body
+    - 5
+    - 1660
+  label: 一春溫門三十三方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d3
+    span:
+    - body
+    - 1660
+    - 5325
+  label: 二夏暑門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d4
+    span:
+    - body
+    - 5325
+    - 6182
+  label: 三冬溫門十五方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d5
+    span:
+    - body
+    - 6182
+    - 9208
+  label: 四瘧疾門五十七方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d6
+    span:
+    - body
+    - 9208
+    - 11555
+  label: 五痢疾門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d7
+    span:
+    - body
+    - 11555
+    - 12985
+  label: 六泄瀉門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d8
+    span:
+    - body
+    - 12985
+    - 15695
+  label: 七痰飲喘咳水氣腫脹門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d9
+    span:
+    - body
+    - 15695
+    - 16088
+  label: 八黃疸門七方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d10
+    span:
+    - body
+    - 16088
+    - 16805
+  label: 九癰瘍痔漏門十五方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d2d11
+    span:
+    - body
+    - 16805
+    - 21041
+  label: 十痘症門五十九方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d3.h1s1
+    span:
+    - body
+    - 21041
+    - 38758
+  label: 曹仁伯醫案
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4.h1s1
+    span:
+    - body
+    - 38758
+    - 50620
+  label: 何元長醫案
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d2
+    span:
+    - body
+    - 38763
+    - 39118
+  label: 一中風門九方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d3
+    span:
+    - body
+    - 39118
+    - 39364
+  label: 二肝風門六方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d4
+    span:
+    - body
+    - 39364
+    - 39823
+  label: 三虛勞門十方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d5
+    span:
+    - body
+    - 39823
+    - 40773
+  label: 四咳嗽門二十二方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d6
+    span:
+    - body
+    - 40773
+    - 41869
+  label: 五吐血門二十六方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d7
+    span:
+    - body
+    - 41869
+    - 41971
+  label: 六肺痿門二方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d8
+    span:
+    - body
+    - 41971
+    - 42188
+  label: 七遺精門四方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d9
+    span:
+    - body
+    - 42188
+    - 42504
+  label: 八淋濁門八方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d10
+    span:
+    - body
+    - 42504
+    - 43341
+  label: 九腫脹門二十二方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d11
+    span:
+    - body
+    - 43341
+    - 43418
+  label: 十黃疸門二方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d12
+    span:
+    - body
+    - 43418
+    - 43716
+  label: 十一噎膈反胃門六方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d13
+    span:
+    - body
+    - 43716
+    - 44016
+  label: 十二痞塊門八方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d14
+    span:
+    - body
+    - 44016
+    - 44208
+  label: 十三嘔吐門五方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d15
+    span:
+    - body
+    - 44208
+    - 44306
+  label: 十四噫噯門三方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d16
+    span:
+    - body
+    - 44306
+    - 44539
+  label: 十五胸痹門六方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d17
+    span:
+    - body
+    - 44539
+    - 44931
+  label: 十六喘哮門十方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d18
+    span:
+    - body
+    - 44931
+    - 45188
+  label: 十七痰門六方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d19
+    span:
+    - body
+    - 45188
+    - 45421
+  label: 十八痰飲門五方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d20
+    span:
+    - body
+    - 45421
+    - 45618
+  label: 十九瘧疾門五方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d21
+    span:
+    - body
+    - 45618
+    - 46123
+  label: 二十瀉痢門十四方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d22
+    span:
+    - body
+    - 46123
+    - 46273
+  label: 二十一便血門四方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d23
+    span:
+    - body
+    - 46273
+    - 46525
+  label: 二十二痿症門六方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d24
+    span:
+    - body
+    - 46525
+    - 46783
+  label: 二十三痹症門七方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d25
+    span:
+    - body
+    - 46783
+    - 46933
+  label: 二十四不寐門三方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d26
+    span:
+    - body
+    - 46933
+    - 46984
+  label: 二十五三消門一方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d27
+    span:
+    - body
+    - 46984
+    - 47069
+  label: 二十六癇症門二方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d28
+    span:
+    - body
+    - 47069
+    - 47397
+  label: 二十七胃脘痛門八方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d29
+    span:
+    - body
+    - 47397
+    - 47620
+  label: 二十八腹痛門六方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d30
+    span:
+    - body
+    - 47620
+    - 47777
+  label: 二十九腰痛門四方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d31
+    span:
+    - body
+    - 47777
+    - 47935
+  label: 三十頭痛門四方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d32
+    span:
+    - body
+    - 47935
+    - 48195
+  label: 三十一眩暈門七方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d33
+    span:
+    - body
+    - 48195
+    - 48285
+  label: 三十二耳目門二方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d34
+    span:
+    - body
+    - 48285
+    - 48580
+  label: 三十三鼻門七方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d35
+    span:
+    - body
+    - 48580
+    - 48874
+  label: 三十四咽喉門七方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d36
+    span:
+    - body
+    - 48874
+    - 49005
+  label: 三十五便閉門三方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d37
+    span:
+    - body
+    - 49005
+    - 49054
+  label: 三十六疝氣門一方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d38
+    span:
+    - body
+    - 49054
+    - 49089
+  label: 三十七汗門一方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d39
+    span:
+    - body
+    - 49089
+    - 49801
+  label: 三十八女科門十六方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep063_jc_000-d4d40
+    span:
+    - body
+    - 49801
+    - 50620
+  label: 三十九時症門十七方
+  type: section
+  level: 2
+hash: sha256:a5880af8afee013626e6bc407b1d0c0421b768e24dd328c186b75533b940a32a
