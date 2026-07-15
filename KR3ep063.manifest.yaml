@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep063/v1
 canonical_location: https://kanripo.org/bkk/KR3ep063/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 葉天士曹仁伯何元長醫案
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep063_000.yaml, hash: 'sha256:aaad05537a0da66785c72b632d81e978b8f757920940719a293d701c6cb1dd6a'}
+  - {seq: 0, filename: KR3ep063_000.yaml, hash: 'sha256:e0d2035f02111b0744fefaac6e3a46d1064e977b4836f21bb05af36792b891a8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep063_000.markers.yaml, hash: 'sha256:804d4cba9434f7461a52af94c8997d5bbc0bbea6f17268fee2d56f754c260cef'}
+  - {seq: 0, role: markers, filename: assets/KR3ep063_000.markers.yaml, hash: 'sha256:be665914792d1d2b8d9b93b4e98179b965a19abeb4739b6f37dba81a2d7f9a75'}
 table_of_contents:
 - ref:
     seq: 0
@@ -540,4 +540,7 @@ table_of_contents:
   label: 三十九時症門十七方
   type: section
   level: 2
-hash: sha256:1d03368cf94a120562873a3292a666c9305595aae5f4855633983141f155eb65
+hash: sha256:595d494fc304eddecd10d694d8f8d66bcaae36b723472aee0f05709f53f377fc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
