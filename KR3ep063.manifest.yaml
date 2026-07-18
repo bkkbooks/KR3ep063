@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ep063_000.yaml, hash: 'sha256:e0d2035f02111b0744fefaac6e3a46d1064e977b4836f21bb05af36792b891a8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep063_000.markers.yaml, hash: 'sha256:be665914792d1d2b8d9b93b4e98179b965a19abeb4739b6f37dba81a2d7f9a75'}
+  - {seq: 0, role: markers, filename: assets/KR3ep063_000.markers.yaml, hash: 'sha256:bb09f450010008e29e1e8ce9c6c6bf9f897d3c44187180b21f05d4632fe3024a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -540,7 +540,7 @@ table_of_contents:
   label: 三十九時症門十七方
   type: section
   level: 2
-hash: sha256:595d494fc304eddecd10d694d8f8d66bcaae36b723472aee0f05709f53f377fc
+hash: sha256:813a8af476426029380dec79738dc52ad1059df0cbadeaa41d972a70885cef3d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
